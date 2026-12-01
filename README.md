@@ -68,6 +68,7 @@ lewis-systems/
 ├── database/                 # Airtable schema and sample data
 ├── docs/
 │   ├── adr/                  # Architecture Decision Records
+│   ├── strategy/             # Company-wide technology and innovation strategy
 │   ├── modules/
 │   │   ├── module-01-crm-database/
 │   │   ├── module-02-google-forms/
@@ -108,7 +109,7 @@ Requirements → Design → Build → Test → Document → Commit → Push
 
 ## Project documentation
 
-Start with the [Project Documentation Index](docs/00-PROJECT-INDEX.md), [Master Project Document](docs/01-MASTER-PROJECT.md), and [Project Status](docs/13-PROJECT-STATUS.md).
+Start with the [Project Documentation Index](docs/00-PROJECT-INDEX.md), [Master Project Document](docs/01-MASTER-PROJECT.md), and [Project Status](docs/13-PROJECT-STATUS.md). The company-wide [Global Technology and Innovation Strategy](docs/strategy/global-technology-and-innovation-strategy.md) explains how Lewis Systems will scout global innovations and validate opportunities for South Africa.
 
 For repository rules, see [Contributing](CONTRIBUTING.md), [Security](docs/16-SECURITY.md), and [Repository Quality Audit](docs/19-REPOSITORY-QUALITY-AUDIT.md).
 
