@@ -208,7 +208,7 @@ The watchlist is the research pipeline for opportunities that may warrant furthe
 - Record uncertainty and conflicting evidence.
 - Revisit important entries when products, competitors, prices, or regulations change.
 
-The watchlist may begin as a simple repository document or issue tracker. A dedicated research database or internal platform should only be developed when the volume of research justifies it.
+The initial opportunity shortlist is maintained separately in the [Global Innovation Watchlist](global-innovation-watchlist.md). It records six research hypotheses, their initial priorities, evidence leads, risks, and next validation steps. The entries are not approved product commitments and must not be treated as verified local market gaps.\n\nThe watchlist may begin as a simple repository document or issue tracker. A dedicated research database or internal platform should only be developed when the volume of research justifies it.
 
 ## 10. Governance, safety, and trust
 
