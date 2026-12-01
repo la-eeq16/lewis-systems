@@ -1,12 +1,12 @@
 # Lewis Systems – Master Project Document
 
-**Document Version:** 3.2  
+**Document Version:** 3.3  
 **Product Version:** 0.3.0  
 **Status:** Active Development  
 **Company:** Lewis Systems  
 **Product:** ClientPilot  
 **Author:** La-eeq Lewis  
-**Last Updated:** 16 November 2026
+**Last Updated:** 01 December 2026
 
 ---
 
@@ -35,7 +35,15 @@ Build a trusted South African provider of practical, intelligent business system
 
 Design and deliver reliable, useful systems that reduce manual work, improve operational visibility, and help businesses operate more effectively.
 
-## 5. Operating principles
+## 5. Global technology and innovation strategy
+
+Lewis Systems will combine local problem discovery with global technology scouting. The company will investigate proven technologies, products, and business models from other markets, verify whether a genuine unmet or underserved need exists in South Africa, and adapt suitable solutions to local customer, infrastructure, affordability, privacy, and regulatory requirements.
+
+The company will remain adaptable and avoid unnecessary dependence on any single AI model, provider, or automation platform. It will prioritise practical customer value, evidence, responsible implementation, and financial discipline over novelty or trend-chasing.
+
+The [Global Technology and Innovation Strategy](strategy/global-technology-and-innovation-strategy.md) is the company-level reference for this approach, including its opportunity evaluation process and Global Innovation Watchlist. This strategy does not change ClientPilot's immediate scope or delivery priorities.
+
+## 6. Operating principles
 
 - **Business first:** understand the problem before selecting technology.
 - **Documentation first:** record requirements, decisions, implementation, and tests.
@@ -46,7 +54,7 @@ Design and deliver reliable, useful systems that reduce manual work, improve ope
 - **Security and privacy:** protect credentials and customer information.
 - **Continuous learning:** review outcomes and improve the delivery process.
 
-## 6. Business model and service direction
+## 7. Business model and service direction
 
 Lewis Systems uses a custom-solution service model. Potential work may include business process automation, client intake, CRM setup, lead management, notifications, reporting, and integrations.
 
@@ -54,23 +62,23 @@ The business should initially prioritise feasible projects that can be delivered
 
 The company-wide target market should not be confused with the initial target market of an individual product.
 
-## 7. Flagship product: ClientPilot
+## 8. Flagship product: ClientPilot
 
 ClientPilot is an AI-enabled client intake and lead qualification platform.
 
 Its purpose is to streamline the journey from a prospective client's first enquiry to a qualified lead and consultation opportunity. The system combines an intake form, CRM records, workflow automation, qualification rules, communication, and scheduling capabilities.
 
-### 7.1 Initial target customer
+### 8.1 Initial target customer
 
 The first ClientPilot release targets small accounting firms in South Africa. This focused initial market allows the product's intake fields, qualification rules, and service workflows to be validated against a specific operating context.
 
 Expansion into other service industries should follow evidence from pilot use and customer feedback, not be assumed as part of the initial release.
 
-### 7.2 Core business problem
+### 8.2 Core business problem
 
 Small firms can lose time and opportunities through manual enquiry handling, slow responses, inconsistent qualification, fragmented customer information, and limited visibility over prospective clients.
 
-### 7.3 Intended outcomes
+### 8.3 Intended outcomes
 
 - Capture enquiries consistently.
 - Reduce repetitive data entry.
@@ -80,7 +88,7 @@ Small firms can lose time and opportunities through manual enquiry handling, slo
 - Support consultation booking.
 - Retain a traceable record of workflow activity.
 
-## 8. Product scope and boundaries
+## 9. Product scope and boundaries
 
 ClientPilot's initial scope centres on client intake, CRM record management, rule-based lead qualification, and the foundations for communication and consultation scheduling.
 
@@ -88,7 +96,7 @@ AI evaluation, Slack notifications, expanded Calendly automation, and end-to-end
 
 ClientPilot should not be described as a fully autonomous or production-ready platform until the relevant integrations, safeguards, and end-to-end tests have been completed.
 
-## 9. Technology strategy
+## 10. Technology strategy
 
 | Layer | MVP / current choice | Future consideration |
 | --- | --- | --- |
@@ -103,7 +111,7 @@ ClientPilot should not be described as a fully autonomous or production-ready pl
 | Development | JavaScript, Visual Studio Code | Expand engineering stack as needed |
 | Version control | Git and GitHub | Continue version-controlled delivery |
 
-### 9.1 Automation platform decision
+### 10.1 Automation platform decision
 
 Make is the selected execution platform for the current MVP. n8n is a future migration option, not the active platform for the current workflow.
 
@@ -111,7 +119,7 @@ The business rules, data structures, and workflow specifications should be docum
 
 See [ADR-004](adr/ADR-004-make-automation-platform.md).
 
-## 10. Current implementation overview
+## 11. Current implementation overview
 
 | Component | Current position |
 | --- | --- |
@@ -127,7 +135,7 @@ WF-001A handles client intake and CRM record creation or updates. WF-001B applie
 
 For the authoritative task-level status and outstanding work, see [13-PROJECT-STATUS.md](13-PROJECT-STATUS.md).
 
-## 11. Development lifecycle
+## 12. Development lifecycle
 
 ```text
 Discover → Specify → Design → Build → Test → Document → Commit → Push
@@ -135,7 +143,7 @@ Discover → Specify → Design → Build → Test → Document → Commit → P
 
 A feature is not complete merely because it has been designed or described. Completion requires implementation, appropriate testing, updated documentation, and a version-controlled record.
 
-## 12. Versioning and documentation governance
+## 13. Versioning and documentation governance
 
 - Product version and document version are separate.
 - Product version changes should follow the project's release/versioning policy.
@@ -144,7 +152,7 @@ A feature is not complete merely because it has been designed or described. Comp
 - The Project Status document should be updated when implementation progress changes.
 - Architecture decisions should be recorded in ADRs, including the context, decision, alternatives, and consequences.
 
-## 13. Immediate project priorities
+## 14. Immediate project priorities
 
 1. Complete and harden the current Make workflows.
 2. Commit sanitised Make blueprint exports and detailed implementation documentation.
