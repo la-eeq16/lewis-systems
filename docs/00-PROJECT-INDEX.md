@@ -41,6 +41,7 @@ A listed document must not be treated as complete merely because a file has been
 | Location | Purpose | Current state |
 | --- | --- | --- |
 | [strategy/global-technology-and-innovation-strategy.md](strategy/global-technology-and-innovation-strategy.md) | Company-wide global technology scouting, South African opportunity validation, localisation, and innovation governance | Active strategic direction |
+| [strategy/global-innovation-watchlist.md](strategy/global-innovation-watchlist.md) | Initial research shortlist of six global technology opportunities for South African markets | Research pipeline; not approved projects |
 | `adr/` | Architecture Decision Records | ADR-004 records Make for the MVP |
 | `modules/module-01-crm-database/` | CRM implementation documentation | Existing; verify against Airtable |
 | `modules/module-02-google-forms/` | Intake form documentation | Existing; verify against live form |
